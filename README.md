@@ -1,10 +1,10 @@
 # dz-cod-kit
 
-> أدوات مفتوحة المصدر للتجارة الإلكترونية في الجزائر: بيانات الولايات التسع والستين، التحقق من أرقام الهاتف الجزائرية، حاسبة توصيل يهيّئها التاجر بأسعاره هو، مولّد صفحة هبوط للدفع عند الاستلام بالعربية (RTL)، ومتتبّع طلبات يصدّر CSV. المشروع في مرحلة ما قبل النشر، ولم يُنشر بعد.
+> أدوات مفتوحة المصدر للتجارة الإلكترونية في الجزائر: بيانات الولايات التسع والستين، التحقق من أرقام الهاتف الجزائرية، حاسبة توصيل يهيّئها التاجر بأسعاره هو، مولّد صفحة هبوط للدفع عند الاستلام بالعربية (RTL)، ومتتبّع طلبات يصدّر CSV. المشروع منشور الآن على GitHub، بلا CI حالياً.
 
 Open-source building blocks for Algerian e-commerce, in plain JavaScript (ESM) with zero dependencies: the 69 wilayas, Algerian phone validation, a delivery calculator the merchant configures with their own prices, an Arabic RTL cash-on-delivery (COD) landing-page generator, and a CSV order tracker.
 
-**Status: pre-release.** Version 0.1.0 has not been published yet. There is no package-registry release to install today; the installation section below describes installing from GitHub once the repository is public, and the API names in the examples should be checked against the final code before the first release.
+**Status: published on GitHub.** Version 0.1.0 is available in this public repository. There is no package-registry release today and no CI workflow is currently included, so install it directly from GitHub and test it with your own data before depending on it.
 
 Documentation: [العربية](README.ar.md) · [Français](README.fr.md)
 
@@ -27,7 +27,7 @@ dz-cod-kit packages those pieces once, with no dependencies, so a developer or a
 
 ## Installation
 
-The project is not published yet. Once the repository is public on GitHub, install it directly from GitHub:
+The project is published on GitHub. Install it directly from GitHub:
 
 ```bash
 npm install git+https://github.com/adalblida-arch/dz-cod-kit.git
@@ -147,7 +147,7 @@ Orders contain personal data (names and phone numbers). Keep exported CSV files 
 - It is not a delivery company and it does not provide delivery prices.
 - It is not a payment service; cash on delivery happens between the merchant, the courier, and the customer.
 - It does not guarantee sales, traffic, or income.
-- It is pre-release software: test it with your own data before depending on it.
+- It is early software with no CI currently included: test it with your own data before depending on it.
 
 ## Contributing
 

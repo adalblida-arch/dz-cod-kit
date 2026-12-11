@@ -2,7 +2,7 @@
 
 Briques open source pour le commerce en ligne en Algérie, en JavaScript simple (ESM) et sans aucune dépendance : les 69 wilayas, la validation des numéros de téléphone algériens, un calculateur de livraison que le commerçant configure avec ses propres prix, un générateur de page d'atterrissage en arabe (RTL) pour le paiement à la livraison, et un suivi de commandes avec export CSV.
 
-**Statut : pré-version.** La version 0.1.0 n'a pas encore été publiée. Il n'existe aujourd'hui aucune version dans un registre de paquets ; la section d'installation ci-dessous décrit l'installation depuis GitHub une fois le dépôt public, et les noms d'API des exemples doivent être vérifiés par rapport au code final avant la première version.
+**Statut : publié sur GitHub.** La version 0.1.0 est disponible dans ce dépôt public. Il n'existe aujourd'hui aucune version dans un registre de paquets et le dépôt n'inclut actuellement aucune CI ; installez-le directement depuis GitHub et testez-le avec vos propres données avant d'en dépendre.
 
 Documentation : [English](README.md) · [العربية](README.ar.md)
 
@@ -25,7 +25,7 @@ dz-cod-kit rassemble ces pièces une bonne fois, sans dépendances, pour qu'un d
 
 ## Installation
 
-Le projet n'est pas encore publié. Une fois le dépôt public sur GitHub, installez-le directement depuis GitHub :
+Le projet est publié sur GitHub. Installez-le directement depuis GitHub :
 
 ```bash
 npm install git+https://github.com/adalblida-arch/dz-cod-kit.git
@@ -145,7 +145,7 @@ Les commandes contiennent des données personnelles (noms et numéros de télép
 - Ce n'est pas une société de livraison et il ne fournit pas de prix de livraison.
 - Ce n'est pas un service de paiement ; le paiement à la livraison se fait entre le commerçant, le livreur et le client.
 - Il ne garantit ni ventes, ni trafic, ni revenu.
-- C'est un logiciel en pré-version : testez-le avec vos propres données avant d'en dépendre.
+- C'est un logiciel récent, sans CI actuellement : testez-le avec vos propres données avant d'en dépendre.
 
 ## Contribuer
 
