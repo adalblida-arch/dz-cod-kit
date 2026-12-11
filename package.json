@@ -1,0 +1,46 @@
+{
+  "name": "dz-cod-kit",
+  "version": "0.1.0",
+  "description": "Zero-dependency tools for Algerian cash-on-delivery commerce: wilayas, phone validation, delivery pricing, RTL landing pages, and order tracking.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./data/wilayas.json": "./data/wilayas.json",
+    "./delivery": "./src/delivery.js",
+    "./landing": "./src/landing.js",
+    "./orders": "./src/orders.js",
+    "./package.json": "./package.json",
+    "./phone": "./src/phone.js",
+    "./wilayas": "./src/wilayas.js"
+  },
+  "scripts": {
+    "example": "node examples/basic.js",
+    "example:landing": "node examples/generate-landing-page.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "algeria",
+    "cod",
+    "ecommerce",
+    "wilayas",
+    "cash-on-delivery",
+    "arabic",
+    "rtl"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adalblida-arch/dz-cod-kit.git"
+  },
+  "files": [
+    "src",
+    "data",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ]
+}
