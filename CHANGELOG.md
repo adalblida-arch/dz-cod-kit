@@ -6,6 +6,10 @@ The format is based on Keep a Changelog, and the project intends to follow seman
 
 ## [Unreleased]
 
+### Fixed
+
+- Browser use (issue #1): the core in `src/` no longer imports `node:fs` or `node:crypto`. Wilaya data ships as a plain JS module kept identical to `data/wilayas.json` by a test, and order ids use Web Crypto with a `getRandomValues()` fallback. 43 local tests pass; still no CI.
+
 ### Planned for 0.1.0 — not yet published
 
 Version 0.1.0 has **not** been published yet. Nothing below should be read as available to install today; this section records what the first release is being prepared to contain, and it will be corrected to match the final code before release.

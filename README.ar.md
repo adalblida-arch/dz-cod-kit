@@ -39,6 +39,19 @@ git clone https://github.com/adalblida-arch/dz-cod-kit.git
 
 لا توجد حزمة منشورة في سجل في هذه المرحلة، فلا تعتمد على اسم حزمة مجرد حتى يُعلن إصدارٌ عنه.
 
+### في متصفح عادي (بلا bundler)
+
+القلب في `src/` يستورد وحدات نسبية فقط — بلا أي وحدات Node — فانسخ `src/` بجانب صفحتك واستورده مباشرة:
+
+```html
+<script type="module">
+  import { listWilayas, createOrderTracker } from "./src/index.js";
+  console.log(listWilayas().length); // 69
+</script>
+```
+
+الاستيراد بالاسم المجرد `"dz-cod-kit"` ما يزال يحتاج Node أو bundler أو import map؛ هذه طريقة عمل المتصفحات، لا تبعية في المشروع. معرّفات الطلبات تستعمل Web Crypto (`crypto.randomUUID()` مع بديل `getRandomValues()`).
+
 ## الاستعمال
 
 ### الولايات

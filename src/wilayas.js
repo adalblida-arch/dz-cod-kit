@@ -1,6 +1,4 @@
-import { readFileSync } from "node:fs";
-
-const DATA_URL = new URL("../data/wilayas.json", import.meta.url);
+import { WILAYAS } from "./wilayas-data.js";
 
 /**
  * Normalize text for forgiving search.
@@ -103,21 +101,10 @@ export function createWilayas(data) {
   });
 }
 
-let cached = null;
+const bundled = createWilayas(WILAYAS);
 
 function loadDefault() {
-  if (cached === null) {
-    let raw;
-    try {
-      raw = readFileSync(DATA_URL, "utf8");
-    } catch (error) {
-      throw new Error(
-        `Could not read the bundled wilaya data at ${DATA_URL.pathname}: ${error.message}`,
-      );
-    }
-    cached = createWilayas(JSON.parse(raw));
-  }
-  return cached;
+  return bundled;
 }
 
 /** Every wilaya in the bundled data file, sorted by code. */

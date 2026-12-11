@@ -41,6 +41,19 @@ git clone https://github.com/adalblida-arch/dz-cod-kit.git
 
 There is no published registry package at this stage, so do not rely on a bare package name until a release announces one.
 
+### In a plain browser (no bundler)
+
+The core in `src/` imports only relative modules — no Node built-ins — so copy `src/` next to your page and import it directly:
+
+```html
+<script type="module">
+  import { listWilayas, createOrderTracker } from "./src/index.js";
+  console.log(listWilayas().length); // 69
+</script>
+```
+
+A bare `"dz-cod-kit"` import still needs Node, a bundler, or an import map; that is how browsers work, not a dependency of this project. Order ids use Web Crypto (`crypto.randomUUID()`, with a `getRandomValues()` fallback).
+
 ## Usage
 
 ### Wilayas
